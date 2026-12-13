@@ -1,0 +1,28 @@
+---
+title: "Alexander J. McNeil"
+subtitle: "Professor of Actuarial Science, University of York"
+about:
+  template: jolla
+  image: images/profile.jpg
+  links:
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.uk/citations?user=fFFOHecAAAAJ
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-6137-2890
+    - icon: building
+      text: York staff page
+      href: https://www.york.ac.uk/management/staff/amcneil/
+    - icon: github
+      text: GitHub
+      href: https://github.com/ajmcneil
+---
+
+I am currently Professor of Actuarial Science at the University of York. I was previously Maxwell Professor of Mathematics in the Maxwell Institute for Mathematical Sciences (Heriot-Watt University and Edinburgh University), where I founded and led the Scottish Financial Risk Academy (2010–2016). Prior to that I was Assistant Professor of Mathematics at ETH Zurich. I was educated at Imperial College London and the University of Cambridge.
+
+My research is in two main areas. I have worked extensively on quantitative methods for financial and insurance risk management, encompassing models for market, credit and insurance risk, financial time series, extreme and correlated risks, and enterprise-wide solvency and capital models. I am also known for my more fundamental work on multivariate statistics, particularly copulas and dependence measures.
+
+I am co-author, with Rüdiger Frey and Paul Embrechts, of [*Quantitative Risk Management: Concepts, Techniques and Tools*](https://press.princeton.edu/books/hardcover/9780691166278/quantitative-risk-management) (Princeton University Press, revised edition 2015), and I maintain the companion site [qrmtutorial.org](https://qrmtutorial.org).
+
+I am an Honorary Fellow of the Institute and Faculty of Actuaries and a Corresponding Member of the Swiss Association of Actuaries.

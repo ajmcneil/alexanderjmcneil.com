@@ -1,0 +1,12 @@
+---
+title: "QRM"
+---
+
+## Quantitative Risk Management (book and tutorial)
+
+*Quantitative Risk Management: Concepts, Techniques and Tools* (McNeil, Frey and Embrechts; Princeton University Press, 2005; revised edition 2015) is a standard text on quantitative methods for financial and insurance risk. The companion site [**qrmtutorial.org**](https://qrmtutorial.org), created with Marius Hofert, offers lecture slides, exercises, R code and videos.
+
+- [Book at Princeton University Press](https://press.princeton.edu/books/hardcover/9780691166278/quantitative-risk-management)
+- [Exercise book (PDF)](https://assets.press.princeton.edu/releases/McNeil_Quantitative_Risk_Management_Exercise_Book.pdf)
+- [Errata for the 2015 edition](https://qrmtutorial.org/errata-2015-edition/)
+

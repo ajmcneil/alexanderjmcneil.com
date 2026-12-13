@@ -1,0 +1,33 @@
+body { font-size: 1.05rem; }
+.lead { font-size: 1.15rem; }
+.profile-img { border-radius: 50%; max-width: 220px; }
+.placeholder { background: #fff8e1; border-left: 4px solid #f9a825; padding: .5rem 1rem; }
+
+ul.pubs { padding-left: 1.2rem; }
+ul.pubs li { margin-bottom: .6rem; }
+
+a.pub-link { white-space: nowrap; font-size: .9em; }
+
+a.pub-link { white-space: nowrap; font-size: .9em; }
+
+/* Highlight the publication a link points to */
+ul.pubs li:target {
+  background: #fff8e1;
+  border-left: 4px solid #f9a825;
+  padding: .4rem .6rem;
+  margin-left: -.6rem;
+  border-radius: 3px;
+  animation: pub-flash 2.5s ease-out;
+}
+@keyframes pub-flash {
+  from { background: #ffe082; }
+  to   { background: #fff8e1; }
+}
+/* keep the target clear of the fixed navbar when scrolled into view */
+ul.pubs li { scroll-margin-top: 5rem; }
+
+/* Equal-weight jump buttons on the Research page */
+.theme-links { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0 1.5rem; }
+.theme-links .btn { text-decoration: none; }
+/* keep section headings clear of the fixed navbar after a jump */
+h2 { scroll-margin-top: 5rem; }

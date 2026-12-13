@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+
+website:
+  title: "Alexander J. McNeil"
+  site-url: https://alexanderjmcneil.com
+  description: "Professor of Actuarial Science, University of York. Quantitative risk management, dependence modelling and time series."
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: software.qmd
+        text: Software
+      - href: qrm.qmd
+        text: QRM
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    left: "© 2026 Alexander J. McNeil"
+    right: "Built with [Quarto](https://quarto.org)"
+  open-graph: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true

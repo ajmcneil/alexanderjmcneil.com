@@ -1,0 +1,9 @@
+---
+title: "Publications"
+---
+
+For an overview of my research, see the [Research](research.qmd) page.
+
+```{=html}
+{{< include _publications.html >}}
+```

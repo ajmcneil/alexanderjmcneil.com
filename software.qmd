@@ -1,0 +1,52 @@
+---
+title: "Software"
+---
+
+I develop R packages and code to accompany my research. Everything is open source on [GitHub](https://github.com/ajmcneil); `tscopula` is also on CRAN.
+
+## Time series copula models
+
+**`tscopula`** — [CRAN](https://cran.r-project.org/package=tscopula) · [GitHub](https://github.com/ajmcneil/tscopula)
+
+Functions for the analysis of time series using copula models. A strictly stationary time series is described by a univariate marginal distribution together with a time series copula process, such as the copula processes of Gaussian ARMA models and D-vine copula processes. The package provides simulation, estimation and forecasting. It accompanies:
+
+- McNeil (2021), "Modelling volatility with v-transforms and copulas", *Risks* [[DOI](https://doi.org/10.3390/risks9010014)]
+- Bladt & McNeil (2022), "Time series copula models using d-vines and v-transforms", *Econometrics and Statistics* [[DOI](https://doi.org/10.1016/j.ecosta.2021.07.004)]
+- Bladt & McNeil (2022), "Time series with infinite-order partial copula dependence", *Dependence Modeling* [[DOI](https://doi.org/10.1515/demo-2022-0105)]
+
+**`tscop`** — [GitHub](https://github.com/ajmcneil/tscop) *(in development)*
+
+A ground-up rebuild of `tscopula`, built on `udp` (below). It adds non-Gaussian pair copulas chosen automatically for D-vine processes, a wider choice of marginal distributions, fitting with two-stage or joint maximum likelihood, rolling one-step-ahead forecasting with scoring and backtests, and compiled (Rcpp) likelihood and simulation code. The legacy `tscopula` package is left untouched.
+
+## Dependence and non-monotonic dependence
+
+**`udp`** — [GitHub](https://github.com/ajmcneil/udp) *(experimental)*
+
+Tools for constructing and applying *uniform distribution preserving* transformations: maps of the unit interval, and of the unit hypercube, that leave the uniform distribution invariant. It includes stochastic inversion of these maps and utilities for checking the distribution-preserving property. Related paper: McNeil & Nešlehová, "Stochastic inversion of multivariate uniform-distribution-preserving transformations", *Statistics & Probability Letters* [[DOI](https://doi.org/10.1016/j.spl.2026.110986)] [[arXiv](https://arxiv.org/abs/2607.07174)].
+
+**`basiscor`** — [GitHub](https://github.com/ajmcneil/basiscor)
+
+Computes *orthonormal basis correlations*, a family of generalizations of Spearman's rank correlation built from orthonormal basis functions (shifted Legendre polynomials or a cosine basis) of the two uniform margins. At degree 1 the basis correlation is exactly Spearman's rho, and higher degrees can detect dependence, including non-monotonic dependence, that ordinary correlation misses. Related paper: McNeil, Nešlehová & Smith, "Measures and models of non-monotonic dependence" [[arXiv](https://arxiv.org/abs/2512.10828)].
+
+**`KendallSignature`** — [GitHub](https://github.com/ajmcneil/KendallSignature)
+
+Illustrates the paper McNeil, Nešlehová & Smith, "On attainability of Kendall's tau matrices and concordance signatures", *Journal of Multivariate Analysis* [[DOI](https://doi.org/10.1016/j.jmva.2022.105033)] [[arXiv](https://arxiv.org/abs/2009.08130)].
+
+## Risk measurement
+
+**`spectralBacktest`** — [GitHub](https://github.com/ajmcneil/spectralBacktest)
+
+Implements spectral backtests of forecast distributions, as described in two papers with Michael Gordy: "Spectral backtests of forecast distributions with application to risk management", *Journal of Banking & Finance* [[DOI](https://doi.org/10.1016/j.jbankfin.2020.105817)] [[arXiv](https://arxiv.org/abs/1708.01489)], and "Spectral backtests unbounded and folded" (accepted for the *Journal of Financial Econometrics*) [[FEDS preprint](https://doi.org/10.17016/FEDS.2024.060)].
+
+## Code for papers and for the QRM book
+
+- [**`papers`**](https://github.com/ajmcneil/papers) is a collection of R scripts and data for my papers, organized by paper.
+- The R code for the book *Quantitative Risk Management* is listed on [qrmtutorial.org/r-code](https://qrmtutorial.org/r-code/).
+
+## Installing from GitHub
+
+```r
+# install.packages("pak")
+pak::pak("ajmcneil/udp")      # likewise: basiscor, tscop, spectralBacktest
+install.packages("tscopula")  # from CRAN
+```

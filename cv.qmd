@@ -1,0 +1,84 @@
+---
+title: "CV"
+---
+
+For publications, see the [Publications](publications.qmd) page. For contact details, see my [York staff page](https://www.york.ac.uk/management/staff/amcneil/).
+
+## Employment
+
+| | |
+|--|----------|
+| **2016–** | Professor of Actuarial Science, School for Business and Society, University of York. Joint Head of Accounting, Finance and Actuarial Science (until 2026). |
+| **2006–2016** | Maxwell Professor, Department of Actuarial Mathematics and Statistics, Heriot-Watt University, and Maxwell Institute for Mathematical Sciences, Edinburgh |
+| **2001–2006** | Assistant Professor, Department of Mathematics, ETH Zurich |
+| **1996–2001** | Swiss Re Research Fellow in Insurance and Financial Mathematics (post-doctoral position), Department of Mathematics, ETH Zurich |
+| **1993–1996** | Post-doctoral Researcher, Department of Applied Mathematics, University of Zurich |
+
+## Education
+
+| | |
+|--|----------|
+| **1989–1993** | PhD in Mathematical Statistics, University of Cambridge. Supervisors: Dr S. Gore and Dr P. Altham. J. T. Knight Prize (1991). |
+| **1988–1989** | Diploma in Mathematical Statistics, University of Cambridge (Distinction). M. S. Bartlett Prize in Applied Probability; Pembroke College Foundress Prize. |
+| **1985–1988** | BSc (Hons) in Mathematics, Imperial College London (First Class) |
+
+## Professional bodies, honours and prizes
+
+- Honorary Fellow of the Faculty of Actuaries (2008)
+- Corresponding Member of the Swiss Association of Actuaries (2008)
+- Fellow of the Royal Statistical Society (1993)
+- Aisenstadt Chair (2017), Centre de Recherches Mathématiques (CRM), Montreal
+- Bob Alting von Geusau Prize (2015) for the best paper in the 2015 volume of *ASTIN Bulletin*
+
+## Editorial roles
+
+- Advisory Board, *Annals of Actuarial Science*
+- Series editor, Springer European Actuarial Academy (EAA) book series
+- Senior editor, *Journal of Risk and Insurance* (until 2023)
+
+## Research funding
+
+| | |
+|--|----------|
+| **2010** | £335,000 from the Scottish Funding Council and £15,000 from industry to create the Scottish Financial Risk Academy (SFRA), a knowledge exchange network for financial services in Scotland |
+| **2012** | £230,000 from the Actuarial Profession to create the Actuarial Research Centre |
+| **2013–2016** | Around £80,000 per year from a consortium of companies to support the SFRA |
+| **2016** | £102,000 from The Data Lab for a project on machine learning for developing multi-asset investment strategies |
+
+## Knowledge exchange and public-sector engagement
+
+| | |
+|--|----------|
+| **2024** | Adviser to a Cabinet Office expert group developing a proposal for an infected blood compensation framework |
+| **2011–2016** | Founder and Director, Scottish Financial Risk Academy, running knowledge exchange activities for the financial services industry |
+| **2006–2009** | Bank of England expert panel on systemic risk |
+
+## Doctoral students
+
+| | |
+|-----|---------|
+| Jonathan Wendin (2006) | Bayesian methods in portfolio credit risk management |
+| Stefano Demarta (2007) | The copula approach to modelling multivariate extremes |
+| Thomas Liniger (2009) | Multivariate Hawkes processes |
+| Mark Cathcart (2012) | Monte Carlo simulation approaches to the valuation and risk management of unit-linked insurance products with guarantees |
+| Yongqiang Bu (2014) | Statistical analyses of default and credit migration data |
+| Paul van Loon (2016) | Quantifying liquidity premia in corporate bond spreads |
+| Iain Ritchie (2016) | Funding liquidity risk and fund transfer pricing in banking |
+| Hsiao Yen Lok (2017) | Risk model validation and backtesting |
+| Janine Balter (2021) | Topics on the fundamental review of the trading book |
+| Jialing Han (2023) | Macroeconomic and financial applications of s-vine copula models for time series |
+| Francesco Meglioli (2026) | Essays on econometric methods for macroprudential analysis |
+
+## Teaching
+
+**University of York (2016–).** Financial Modelling in R; Further Statistics for Actuarial Science; Actuarial Modelling; Decision Theory and Bayesian Analysis.
+
+**Earlier courses** at Heriot-Watt University and ETH Zurich included credit risk modelling and management, time series analysis, financial risk management, quantitative methods for financial risk management, empirical methods for finance, and extreme value theory (with P. Embrechts), as well as statistics and data analysis courses taught in German.
+
+**Guest lecture courses:** ENSAE (Paris), Scuola Normale Superiore (Pisa), University of Lisbon, University of Strasbourg, University of Guanajuato (Mexico), Columbia University (New York) and CRM Montreal.
+
+**Teaching materials:** slides, exercises and R code accompanying the book *Quantitative Risk Management* are at [qrmtutorial.org](https://qrmtutorial.org). See also the [lecture videos](https://qrmtutorial.org/videos/).
+
+## Languages
+
+English (mother tongue) and German (fluent).
