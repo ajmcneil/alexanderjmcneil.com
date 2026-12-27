@@ -23,7 +23,7 @@ website:
       - href: cv.qmd
         text: CV
   page-footer:
-    left: "© 2026 Alexander J. McNeil"
+    left: '© 2026 Alexander J. McNeil &nbsp;[✉](mailto:alexanderjmcneil@gmail.com "Email")'
     right: "Built with [Quarto](https://quarto.org)"
   open-graph: true
 
@@ -33,3 +33,4 @@ format:
     css: styles.css
     toc: false
     link-external-newwindow: true
+    email-obfuscation: javascript

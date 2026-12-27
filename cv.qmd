@@ -2,7 +2,9 @@
 title: "CV"
 ---
 
-For publications, see the [Publications](publications.qmd) page. For contact details, see my [York staff page](https://www.york.ac.uk/management/staff/amcneil/).
+UK and EU citizen · Fluent German (taught at ETH Zurich)
+
+For publications, see the [Publications](publications.qmd) page. Contact: [alexanderjmcneil@gmail.com](mailto:alexanderjmcneil@gmail.com).
 
 ## Employment
 
@@ -81,4 +83,4 @@ For publications, see the [Publications](publications.qmd) page. For contact det
 
 ## Languages
 
-English (mother tongue) and German (fluent).
+English (mother tongue); German (fluent); Swiss German (good understanding).

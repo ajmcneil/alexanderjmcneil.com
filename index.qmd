@@ -4,6 +4,7 @@ subtitle: "Professor of Actuarial Science, University of York"
 about:
   template: jolla
   image: images/profile.jpg
+  image-alt: "Portrait of Alexander J. McNeil"
   links:
     - icon: mortarboard
       text: Google Scholar
@@ -18,6 +19,8 @@ about:
       text: GitHub
       href: https://github.com/ajmcneil
 ---
+
+I develop models, software and learning materials for quantitative risk management, statistics and actuarial science.
 
 I am currently Professor of Actuarial Science at the University of York. I was previously Maxwell Professor of Mathematics in the Maxwell Institute for Mathematical Sciences (Heriot-Watt University and Edinburgh University), where I founded and led the Scottish Financial Risk Academy (2010–2016). Prior to that I was Assistant Professor of Mathematics at ETH Zurich. I was educated at Imperial College London and the University of Cambridge.
 
