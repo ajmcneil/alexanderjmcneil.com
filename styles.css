@@ -31,3 +31,5 @@ ul.pubs li { scroll-margin-top: 5rem; }
 .theme-links .btn { text-decoration: none; }
 /* keep section headings clear of the fixed navbar after a jump */
 h2 { scroll-margin-top: 5rem; }
+/* Email envelope in the footer: no underline */
+.nav-footer a.email { text-decoration: none; }

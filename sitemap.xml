@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://alexanderjmcneil.com/cv.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
-  </url>
-  <url>
     <loc>https://alexanderjmcneil.com/publications.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alexanderjmcneil.com/research.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alexanderjmcneil.com/qrm.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alexanderjmcneil.com/software.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
+    <lastmod>2026-12-27T16:29:44.123Z</lastmod>
   </url>
   <url>
     <loc>https://alexanderjmcneil.com/index.html</loc>
-    <lastmod>2026-12-14T09:08:05.962Z</lastmod>
+    <lastmod>2026-12-27T16:29:44.123Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexanderjmcneil.com/research.html</loc>
+    <lastmod>2026-12-27T16:29:44.123Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexanderjmcneil.com/software.html</loc>
+    <lastmod>2026-12-27T16:29:44.123Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexanderjmcneil.com/cv.html</loc>
+    <lastmod>2026-12-27T16:29:44.122Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexanderjmcneil.com/qrm.html</loc>
+    <lastmod>2026-12-27T16:29:44.123Z</lastmod>
   </url>
 </urlset>
