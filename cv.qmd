@@ -2,9 +2,11 @@
 title: "CV"
 ---
 
-UK and EU citizen · Fluent German (taught at ETH Zurich)
+Right to work in the UK, EU and Switzerland (UK and EU citizen)
 
-For publications, see the [Publications](publications.qmd) page. Contact: [alexanderjmcneil@gmail.com](mailto:alexanderjmcneil@gmail.com).
+Contact: [alexanderjmcneil@gmail.com](mailto:alexanderjmcneil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alexander-mcneil-397a34/).
+
+For publications, see the [Publications](publications.qmd) page.
 
 ## Employment
 
@@ -16,6 +18,20 @@ For publications, see the [Publications](publications.qmd) page. Contact: [alexa
 | **1996–2001** | Swiss Re Research Fellow in Insurance and Financial Mathematics (post-doctoral position), Department of Mathematics, ETH Zurich |
 | **1993–1996** | Post-doctoral Researcher, Department of Applied Mathematics, University of Zurich |
 
+## Industry experience
+
+**Consultancy.** Projects for companies and agencies including Swiss Re, Zurich Insurance, SCOR, Barrie & Hibbert and the US Federal Housing Finance Agency.
+
+**Professional training.** Courses on quantitative risk management for practitioners, including:
+
+- Training for Standard Life, ABN AMRO and KPMG
+- Summer schools of the Swiss Association of Actuaries (2006, 2016)
+- Shorter industry courses for the Swiss Association of Actuaries, the European Actuarial Academy, Cornell University and the Centre de Recerca Matemàtica, Barcelona (First Banco de Santander Financial Engineering School)
+
+**Advisory roles.** Bank of England expert panel on systemic risk (2006–2009); Cabinet Office expert group developing a proposal for an infected blood compensation framework (2024).
+
+**Knowledge exchange.** Founder and Director, [Scottish Financial Risk Academy](https://www.sfrascottishfinancialriskacademy.com) (2010–2016), running knowledge exchange activities for the financial services industry.
+
 ## Education
 
 | | |
@@ -23,6 +39,10 @@ For publications, see the [Publications](publications.qmd) page. Contact: [alexa
 | **1989–1993** | PhD in Mathematical Statistics, University of Cambridge. Supervisors: Dr S. Gore and Dr P. Altham. J. T. Knight Prize (1991). |
 | **1988–1989** | Diploma in Mathematical Statistics, University of Cambridge (Distinction). M. S. Bartlett Prize in Applied Probability; Pembroke College Foundress Prize. |
 | **1985–1988** | BSc (Hons) in Mathematics, Imperial College London (First Class) |
+
+## Languages
+
+English (mother tongue); German (fluent); Swiss German (good understanding).
 
 ## Professional bodies, honours and prizes
 
@@ -46,14 +66,6 @@ For publications, see the [Publications](publications.qmd) page. Contact: [alexa
 | **2012** | £230,000 from the Actuarial Profession to create the Actuarial Research Centre |
 | **2013–2016** | Around £80,000 per year from a consortium of companies to support the SFRA |
 | **2016** | £102,000 from The Data Lab for a project on machine learning for developing multi-asset investment strategies |
-
-## Knowledge exchange and public-sector engagement
-
-| | |
-|--|----------|
-| **2024** | Adviser to a Cabinet Office expert group developing a proposal for an infected blood compensation framework |
-| **2011–2016** | Founder and Director, Scottish Financial Risk Academy, running knowledge exchange activities for the financial services industry |
-| **2006–2009** | Bank of England expert panel on systemic risk |
 
 ## Doctoral students
 
@@ -80,7 +92,3 @@ For publications, see the [Publications](publications.qmd) page. Contact: [alexa
 **Guest lecture courses:** ENSAE (Paris), Scuola Normale Superiore (Pisa), University of Lisbon, University of Strasbourg, University of Guanajuato (Mexico), Columbia University (New York) and CRM Montreal.
 
 **Teaching materials:** slides, exercises and R code accompanying the book *Quantitative Risk Management* are at [qrmtutorial.org](https://qrmtutorial.org). See also the [lecture videos](https://qrmtutorial.org/videos/).
-
-## Languages
-
-English (mother tongue); German (fluent); Swiss German (good understanding).
