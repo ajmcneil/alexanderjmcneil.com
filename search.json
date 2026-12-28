@@ -11,7 +11,7 @@
     "href": "index.html",
     "title": "Alexander J. McNeil",
     "section": "",
-    "text": "I develop models, software and learning materials for quantitative risk management, statistics and actuarial science.\nI am currently Professor of Actuarial Science at the University of York. I was previously Maxwell Professor of Mathematics in the Maxwell Institute for Mathematical Sciences (Heriot-Watt University and Edinburgh University), where I founded and led the Scottish Financial Risk Academy (2010–2016). Prior to that I was Assistant Professor of Mathematics at ETH Zurich. I was educated at Imperial College London and the University of Cambridge.\nMy research is in two main areas. I have worked extensively on quantitative methods for financial and insurance risk management, encompassing models for market, credit and insurance risk, financial time series, extreme and correlated risks, and enterprise-wide solvency and capital models. I am also known for my more fundamental work on multivariate statistics, particularly copulas and dependence measures.\nI am co-author, with Rüdiger Frey and Paul Embrechts, of Quantitative Risk Management: Concepts, Techniques and Tools (Princeton University Press, revised edition 2015), and I maintain the companion site qrmtutorial.org.\nI am an Honorary Fellow of the Institute and Faculty of Actuaries and a Corresponding Member of the Swiss Association of Actuaries."
+    "text": "I develop models, software and learning materials for quantitative risk management, statistics and actuarial science. I provide consulting and training to insurers, reinsurers, banks and public bodies.\nI am currently Professor of Actuarial Science at the University of York. I spent 13 years in Zurich (1993–2006), first at the University of Zurich and then at ETH Zurich, where I was Swiss Re Research Fellow and later Assistant Professor of Mathematics. I was then Maxwell Professor in the Maxwell Institute for Mathematical Sciences (Heriot-Watt University and Edinburgh University), where I founded and led the Scottish Financial Risk Academy (2010–2016). I was educated at Imperial College London and the University of Cambridge.\nMy research is in two main areas. I have worked extensively on quantitative methods for financial and insurance risk management, encompassing models for market, credit and insurance risk, financial time series, extreme and correlated risks, and enterprise-wide solvency and capital models. I am also known for my more fundamental work on multivariate statistics, particularly copulas and dependence measures.\nI am co-author, with Rüdiger Frey and Paul Embrechts, of Quantitative Risk Management: Concepts, Techniques and Tools (Princeton University Press, revised edition 2015), and I maintain the companion site qrmtutorial.org.\nI am an Honorary Fellow of the Institute and Faculty of Actuaries and a Corresponding Member of the Swiss Association of Actuaries."
   },
   {
     "objectID": "research.html",
@@ -81,7 +81,7 @@
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "UK and EU citizen · Fluent German (taught at ETH Zurich)\nFor publications, see the Publications page. Contact: alexanderjmcneil at gmail dot com."
+    "text": "Right to work in the UK, EU and Switzerland (UK and EU citizen)\nContact: alexanderjmcneil at gmail dot com · LinkedIn.\nFor publications, see the Publications page."
   },
   {
     "objectID": "cv.html#employment",
@@ -91,11 +91,25 @@
     "text": "Employment\n\n\n\n\n\n\n\n2016–\nProfessor of Actuarial Science, School for Business and Society, University of York. Joint Head of Accounting, Finance and Actuarial Science (until 2026).\n\n\n2006–2016\nMaxwell Professor, Department of Actuarial Mathematics and Statistics, Heriot-Watt University, and Maxwell Institute for Mathematical Sciences, Edinburgh\n\n\n2001–2006\nAssistant Professor, Department of Mathematics, ETH Zurich\n\n\n1996–2001\nSwiss Re Research Fellow in Insurance and Financial Mathematics (post-doctoral position), Department of Mathematics, ETH Zurich\n\n\n1993–1996\nPost-doctoral Researcher, Department of Applied Mathematics, University of Zurich"
   },
   {
+    "objectID": "cv.html#industry-experience",
+    "href": "cv.html#industry-experience",
+    "title": "CV",
+    "section": "Industry experience",
+    "text": "Industry experience\nConsultancy. Projects for companies and agencies including Swiss Re, Zurich Insurance, SCOR, Barrie & Hibbert and the US Federal Housing Finance Agency.\nProfessional training. Courses on quantitative risk management for practitioners, including:\n\nTraining for Standard Life, ABN AMRO and KPMG\nSummer schools of the Swiss Association of Actuaries (2006, 2016)\nShorter industry courses for the Swiss Association of Actuaries, the European Actuarial Academy, Cornell University and the Centre de Recerca Matemàtica, Barcelona (First Banco de Santander Financial Engineering School)\n\nAdvisory roles. Bank of England expert panel on systemic risk (2006–2009); Cabinet Office expert group developing a proposal for an infected blood compensation framework (2024).\nKnowledge exchange. Founder and Director, Scottish Financial Risk Academy (2010–2016), running knowledge exchange activities for the financial services industry."
+  },
+  {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "CV",
     "section": "Education",
     "text": "Education\n\n\n\n\n\n\n\n1989–1993\nPhD in Mathematical Statistics, University of Cambridge. Supervisors: Dr S. Gore and Dr P. Altham. J. T. Knight Prize (1991).\n\n\n1988–1989\nDiploma in Mathematical Statistics, University of Cambridge (Distinction). M. S. Bartlett Prize in Applied Probability; Pembroke College Foundress Prize.\n\n\n1985–1988\nBSc (Hons) in Mathematics, Imperial College London (First Class)"
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "CV",
+    "section": "Languages",
+    "text": "Languages\nEnglish (mother tongue); German (fluent); Swiss German (good understanding)."
   },
   {
     "objectID": "cv.html#professional-bodies-honours-and-prizes",
@@ -119,13 +133,6 @@
     "text": "Research funding\n\n\n\n\n\n\n\n2010\n£335,000 from the Scottish Funding Council and £15,000 from industry to create the Scottish Financial Risk Academy (SFRA), a knowledge exchange network for financial services in Scotland\n\n\n2012\n£230,000 from the Actuarial Profession to create the Actuarial Research Centre\n\n\n2013–2016\nAround £80,000 per year from a consortium of companies to support the SFRA\n\n\n2016\n£102,000 from The Data Lab for a project on machine learning for developing multi-asset investment strategies"
   },
   {
-    "objectID": "cv.html#knowledge-exchange-and-public-sector-engagement",
-    "href": "cv.html#knowledge-exchange-and-public-sector-engagement",
-    "title": "CV",
-    "section": "Knowledge exchange and public-sector engagement",
-    "text": "Knowledge exchange and public-sector engagement\n\n\n\n\n\n\n\n2024\nAdviser to a Cabinet Office expert group developing a proposal for an infected blood compensation framework\n\n\n2011–2016\nFounder and Director, Scottish Financial Risk Academy, running knowledge exchange activities for the financial services industry\n\n\n2006–2009\nBank of England expert panel on systemic risk"
-  },
-  {
     "objectID": "cv.html#doctoral-students",
     "href": "cv.html#doctoral-students",
     "title": "CV",
@@ -138,13 +145,6 @@
     "title": "CV",
     "section": "Teaching",
     "text": "Teaching\nUniversity of York (2016–). Financial Modelling in R; Further Statistics for Actuarial Science; Actuarial Modelling; Decision Theory and Bayesian Analysis.\nEarlier courses at Heriot-Watt University and ETH Zurich included credit risk modelling and management, time series analysis, financial risk management, quantitative methods for financial risk management, empirical methods for finance, and extreme value theory (with P. Embrechts), as well as statistics and data analysis courses taught in German.\nGuest lecture courses: ENSAE (Paris), Scuola Normale Superiore (Pisa), University of Lisbon, University of Strasbourg, University of Guanajuato (Mexico), Columbia University (New York) and CRM Montreal.\nTeaching materials: slides, exercises and R code accompanying the book Quantitative Risk Management are at qrmtutorial.org. See also the lecture videos."
-  },
-  {
-    "objectID": "cv.html#languages",
-    "href": "cv.html#languages",
-    "title": "CV",
-    "section": "Languages",
-    "text": "Languages\nEnglish (mother tongue); German (fluent); Swiss German (good understanding)."
   },
   {
     "objectID": "qrm.html",
